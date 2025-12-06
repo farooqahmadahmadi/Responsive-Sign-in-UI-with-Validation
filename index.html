@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login — Romantic</title>
+    <!-- Fonts for a romantic look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">🔐</div>
+          <h1 class="brand-title">Welcome back</h1>
+          <p class="brand-sub">Sign in to continue to your account</p>
+        </div>
+
+        <form class="login-form" id="loginForm" action="#" method="post" novalidate aria-describedby="formMessage">
+
+          <div id="formMessage" class="form-message" aria-live="polite"></div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="username" />
+            <div class="error-text" id="emailError" aria-live="assertive"></div>
+          </div>
+
+          <div class="field field-password">
+            <label for="password">Password</label>
+            <div class="password-row">
+              <input id="password" name="password" type="password" placeholder="Minimum 6 characters" required autocomplete="current-password" minlength="6" />
+              <button type="button" class="btn toggle" id="togglePassword" aria-pressed="false" aria-label="Show password">Show</button>
+            </div>
+            <div class="error-text" id="passwordError" aria-live="assertive"></div>
+          </div>
+
+          <div class="options">
+            <label class="checkbox">
+              <input type="checkbox" name="remember" id="remember" />
+              <span>Remember me</span>
+            </label>
+            <a class="forgot" href="#">Forgot password?</a>
+          </div>
+
+          <button class="btn primary" id="submitBtn" type="submit">Sign in</button>
+
+          <div class="divider"><span>or</span></div>
+
+          <div class="socials">
+            <button class="btn social" type="button" aria-label="Sign in with Google">Google</button>
+            <button class="btn social" type="button" aria-label="Sign in with GitHub">GitHub</button>
+          </div>
+        </form>
+        <script src="script.js" defer></script>
+
+        <p class="signup">Don't have an account? <a href="#">Create one</a></p>
+      </section>
+    </main>
+  </body>
+</html>
